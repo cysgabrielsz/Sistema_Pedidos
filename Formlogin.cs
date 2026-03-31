@@ -47,16 +47,17 @@ namespace Sistema_Pedidos
                     int count = Convert.ToInt32(cmd.ExecuteScalar());
                     if (count == 1)
                     {
-                        MessageBox.Show("Login bem-sucedido!");                 
+                        MessageBox.Show("Login bem-sucedido!");
+                        forminicial formInicial = new forminicial();
+                        formInicial.Show();
+                        this.Hide();
                     }
                     else
                     {
                         MessageBox.Show("Email ou senha incorretos.");
                     }
                 }
-                forminicial formInicial = new forminicial();
-                formInicial.Show();
-                this.Hide();
+                
             }
             
                 
